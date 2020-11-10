@@ -28,6 +28,12 @@ Typically if a API provides a Vector implmentation is can only store three numbe
 
 The following is a example of creating a three integer Vector. While you can use a typical constructor to create a instance of Vector3, its more complex as you need to specify the convertion from BigDecimal to the number type, so using ```valueOf``` is a much more simple way of creating a Vector. 
 
+### Vector2
+
+    Vector2<Integer> vector = Vector2.valueOf(2, 1);
+
+Vector2 holds two numbers in the form of XZ. This is designed for Minecraft which uses the form of XYZ. Vector2 was designed for a birds eye view on the game, hence why its XZ instead of XY. 
+
 ### General
 
 You can convert any vector to another number type by doing the following
