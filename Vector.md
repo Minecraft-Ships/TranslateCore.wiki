@@ -5,9 +5,9 @@ A vector is a set of numbers stored into a single object. It is immutable (and t
 
 ## Meta
 
-**Importance:** HIGH
-**Ease** SIMPLE
-**Implementation Specific** FALSE
+* **Importance:** HIGH
+* **Ease** SIMPLE
+* **Implementation Specific** FALSE
 
 ## Usage
 The vector API is used within ShipsCore in a lot of of places, here are some examples.
